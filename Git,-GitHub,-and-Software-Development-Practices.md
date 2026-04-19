@@ -1,5 +1,5 @@
-<html><head></head><body><h1>Git, GitHub, and Software Development Practices</h1>
-<h2>Overview</h2>
+<html><head></head><body>
+<h1>Overview</h1>
 <ol>
 <li><a href="">Git and GitHub</a></li>
 <li><a href="">GitHub Repository Features</a></li>
