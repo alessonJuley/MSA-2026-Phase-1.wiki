@@ -1,1 +1,1 @@
-Welcome to the MSA-2026-Phase-1 wiki!
+The pages below includes my notes and reflections of each modules for Phase 1 of the software development branch.
